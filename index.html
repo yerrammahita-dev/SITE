@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Interactive Site</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 80px;
+      background-color: #f0f4f8;
+    }
+    button {
+      padding: 12px 24px;
+      font-size: 16px;
+      background-color: #0070f3;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0051a2;
+    }
+  </style>
+</head>
+<body>
+  <h1 id="title">Hey! Welcome to my site.</h1>
+  <button onclick="changeMessage()">Click me!</button>
+
+  <script>
+    function changeMessage() {
+      document.getElementById('title').textContent = 'You made it interactive! 🎉';
+    }
+  </script>
+</body>
+</html>
